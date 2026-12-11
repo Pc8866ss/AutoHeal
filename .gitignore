@@ -1,0 +1,41 @@
+# Environment & Secrets (NEVER commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js (if used for frontend/dashboard)
+node_modules/
+dist/
+build/
+
+# AutoHeal runtime data, logs & temporary sandboxes
+logs/
+*.log
+crash_events/
+sandboxes/
+tmp/
+*.diff
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
